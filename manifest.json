@@ -1,0 +1,142 @@
+{
+  "id": "nuvio-custom-iptv",
+  "version": "1.0.0",
+  "name": "Nuvio Custom IPTV",
+  "description": "Custom IPTV with 15 headers: Live Arabic TV, Live Sports/beIN, Live English TV, Streaming, مسلسلات رمضان, Live Cooking, Studios, Genres, التصنيفات, الدول العربية, سينما العالم, كلاسيكيات, مميز, Top & New",
+  "logo": "https://stremio-iptv-szie.onrender.com/logo.png",
+  "background": "https://stremio-iptv-szie.onrender.com/background.png",
+  "types": ["tv", "movie", "series"],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "live-arabic",
+      "name": "📺 Live Arabic TV",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "live-sports",
+      "name": "⚽ Live Sports / beIN",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "live-english",
+      "name": "🇬🇧🇺🇸 Live English TV",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "streaming",
+      "name": "📺 Streaming",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "ramadan",
+      "name": "🌙 مسلسلات رمضان",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "tv",
+      "id": "cooking",
+      "name": "🍳 Live Cooking",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "studios",
+      "name": "🎥 Studios",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "genres",
+      "name": "🎭 Genres",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "categories",
+      "name": "🏷️ التصنيفات",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "arab-countries",
+      "name": "🌍 الدول العربية",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "world-cinema",
+      "name": "🎬 سينما العالم",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "classics",
+      "name": "🎬 كلاسيكيات",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "featured-arabic",
+      "name": "مميز",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    },
+    {
+      "type": "movie",
+      "id": "top-new",
+      "name": "🔥 Top & New",
+      "extra": [
+        { "name": "genre", "isRequired": false },
+        { "name": "skip", "isRequired": false }
+      ]
+    }
+  ],
+  "resources": [
+    { "name": "stream", "types": ["tv"] },
+    { "name": "meta", "types": ["tv", "movie", "series"] }
+  ],
+  "idPrefixes": ["nuvio-custom"]
+}
