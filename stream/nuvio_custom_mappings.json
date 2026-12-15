@@ -1,0 +1,15 @@
+{
+  "nuvio-custom:cook": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:food": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:cooking-ar": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:uni": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:wb": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:dis": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:sony": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:param": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:fox20": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:lions": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:a24": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:neon": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}],
+  "nuvio-custom:mgm": [{"title": "Main Stream", "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8", "type": "hls"}]
+}
