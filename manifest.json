@@ -2,141 +2,35 @@
   "id": "nuvio-custom-iptv",
   "version": "1.0.0",
   "name": "Nuvio Custom IPTV",
-  "description": "Custom IPTV with 15 headers: Live Arabic TV, Live Sports/beIN, Live English TV, Streaming, مسلسلات رمضان, Live Cooking, Studios, Genres, التصنيفات, الدول العربية, سينما العالم, كلاسيكيات, مميز, Top & New",
+  "description": "Custom IPTV with 16 TV categories",
   "logo": "https://stremio-iptv-szie.onrender.com/logo.png",
   "background": "https://stremio-iptv-szie.onrender.com/background.png",
-  "types": ["tv", "movie", "series"],
+  "types": ["tv"],
   "catalogs": [
-    {
-      "type": "tv",
-      "id": "live-arabic",
-      "name": "📺 Live Arabic TV",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "tv",
-      "id": "live-sports",
-      "name": "⚽ Live Sports / beIN",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "tv",
-      "id": "live-english",
-      "name": "🇬🇧🇺🇸 Live English TV",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "tv",
-      "id": "streaming",
-      "name": "📺 Streaming",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "series",
-      "id": "ramadan",
-      "name": "🌙 مسلسلات رمضان",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "tv",
-      "id": "cooking",
-      "name": "🍳 Live Cooking",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "studios",
-      "name": "🎥 Studios",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "genres",
-      "name": "🎭 Genres",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "categories",
-      "name": "🏷️ التصنيفات",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "arab-countries",
-      "name": "🌍 الدول العربية",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "world-cinema",
-      "name": "🎬 سينما العالم",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "classics",
-      "name": "🎬 كلاسيكيات",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "featured-arabic",
-      "name": "مميز",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    },
-    {
-      "type": "movie",
-      "id": "top-new",
-      "name": "🔥 Top & New",
-      "extra": [
-        { "name": "genre", "isRequired": false },
-        { "name": "skip", "isRequired": false }
-      ]
-    }
+    { "type": "tv", "id": "iptv-ae", "name": "📺 Live Arabic TV" },
+    { "type": "tv", "id": "iptv-sa", "name": "📺 Live Arabic TV" },
+    { "type": "tv", "id": "iptv-sports", "name": "⚽ Live Sports / beIN" },
+    { "type": "tv", "id": "iptv-uk", "name": "🇬🇧🇺🇸 Live English TV" },
+    { "type": "tv", "id": "iptv-us", "name": "🇬🇧🇺🇸 Live English TV" },
+    { "type": "tv", "id": "iptv-news", "name": "📰 News" },
+    { "type": "tv", "id": "iptv-movies", "name": "🎬 سينما العالم" },
+    { "type": "tv", "id": "iptv-music", "name": "🎵 Music" },
+    { "type": "tv", "id": "iptv-kids", "name": "👶 Kids" },
+    { "type": "tv", "id": "iptv-entertainment", "name": "🎭 Genres" },
+    { "type": "tv", "id": "iptv-religious", "name": "🕌 Religious" },
+    { "type": "tv", "id": "iptv-documentary", "name": "📹 Documentary" },
+    { "type": "tv", "id": "iptv-pk", "name": "📺 Live TV · Pakistan" },
+    { "type": "tv", "id": "iptv-freetv", "name": "📺 Live TV · Free-TV Picks" },
+    { "type": "tv", "id": "iptv-in", "name": "📺 Live TV · India" },
+    { "type": "tv", "id": "iptv-tr", "name": "📺 Live TV · Turkey" }
   ],
   "resources": [
-    { "name": "stream", "types": ["tv"] },
-    { "name": "meta", "types": ["tv", "movie", "series"] }
+    { "name": "catalog", "types": ["tv"] },
+    { "name": "meta", "types": ["tv"] },
+    { "name": "stream", "types": ["tv"] }
   ],
-  "idPrefixes": ["nuvio-custom"]
+  "idPrefixes": ["iptv:"],
+  "behaviorHints": {
+    "configurable": false
+  }
 }
