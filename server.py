@@ -6,13 +6,12 @@ STREMIO = 'https://stremio-iptv-szie.onrender.com'
 class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         p = self.path.split('?')[0].split('#')[0].lstrip('/')
-        if p.endswith('.json'):
-            p = p[:-5]
-        p = p.replace(':', '_')
-        # Try with .json first
-        full = os.path.join(BASE, p + '.json')
+        # Just map : to _ and look for the file
+        full = os.path.join(BASE, p.replace(':', '_'))
         if not os.path.exists(full):
-            full = os.path.join(BASE, p)
+            # Try without .json
+            if p.endswith('.json'):
+                full = os.path.join(BASE, p[:-5].replace(':', '_'))
         if not os.path.exists(full):
             # Proxy through stremio
             try:
