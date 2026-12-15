@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:lb",
+  "type": "movie",
+  "name": "لبنان",
+  "poster": "https://i.imgur.com/SWa6PX4.png",
+  "description": "Lebanon",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/SWa6PX4.png",
+  "logo": ""
+}

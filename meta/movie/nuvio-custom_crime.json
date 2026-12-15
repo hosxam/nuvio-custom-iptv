@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:crime",
+  "type": "movie",
+  "name": "Crime",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Crime.png",
+  "description": "Crime movies",
+  "releaseInfo": "",
+  "genres": [
+    "Crime"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Crime.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Crime.png"
+}

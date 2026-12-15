@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:ma",
+  "type": "movie",
+  "name": "المغرب",
+  "poster": "https://i.imgur.com/IlT8U6S.png",
+  "description": "Morocco",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/IlT8U6S.png",
+  "logo": ""
+}

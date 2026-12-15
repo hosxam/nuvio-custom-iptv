@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:fa3",
+  "type": "movie",
+  "name": "مميز 3",
+  "poster": "https://i.imgur.com/otAHLRo.png",
+  "description": "Featured Arabic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Featured"
+  ],
+  "background": "https://i.imgur.com/otAHLRo.png",
+  "logo": ""
+}

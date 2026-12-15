@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:hll",
+  "type": "movie",
+  "name": "Hollywood",
+  "poster": "https://i.imgur.com/hVNIwgE.png",
+  "description": "Hollywood movies",
+  "releaseInfo": "",
+  "genres": [
+    "World"
+  ],
+  "background": "https://i.imgur.com/hVNIwgE.png",
+  "logo": ""
+}

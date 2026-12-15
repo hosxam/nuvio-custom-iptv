@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:fox20",
+  "type": "movie",
+  "name": "20th Century Fox",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Fox20.png",
+  "description": "20th Century Fox",
+  "releaseInfo": "",
+  "genres": [
+    "Studios"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Fox20.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Fox20.png"
+}

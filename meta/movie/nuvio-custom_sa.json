@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:sa",
+  "type": "movie",
+  "name": "السعودية",
+  "poster": "https://i.imgur.com/hVNIwgE.png",
+  "description": "Saudi Arabia",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/hVNIwgE.png",
+  "logo": ""
+}

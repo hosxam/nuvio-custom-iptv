@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:aganee",
+  "type": "movie",
+  "name": "أغاني",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Aganee.png",
+  "description": "أغاني",
+  "releaseInfo": "",
+  "genres": [
+    "Arabic"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Aganee.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Aganee.png"
+}

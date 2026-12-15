@@ -1,0 +1,14 @@
+{
+  "id": "nuvio-custom:r7",
+  "type": "series",
+  "name": "مسلسلات رمضان 7",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Ramadan7.png",
+  "description": "مسلسلات رمضان 7",
+  "releaseInfo": "",
+  "genres": [
+    "Ramadan",
+    "Arabic"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Ramadan7.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Ramadan7.png"
+}

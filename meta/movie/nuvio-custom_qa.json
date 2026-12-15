@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:qa",
+  "type": "movie",
+  "name": "قطر",
+  "poster": "https://i.imgur.com/zgMqQPQ.png",
+  "description": "Qatar",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/zgMqQPQ.png",
+  "logo": ""
+}

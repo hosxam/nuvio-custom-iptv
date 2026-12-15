@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:neon",
+  "type": "movie",
+  "name": "Neon",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Neon.png",
+  "description": "Neon",
+  "releaseInfo": "",
+  "genres": [
+    "Studios"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Neon.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Neon.png"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:thriller",
+  "type": "movie",
+  "name": "Thriller",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Thriller.png",
+  "description": "Thriller movies",
+  "releaseInfo": "",
+  "genres": [
+    "Thriller"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Thriller.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Thriller.png"
+}

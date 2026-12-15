@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:bh",
+  "type": "movie",
+  "name": "البحرين",
+  "poster": "https://i.imgur.com/rBixF3P.png",
+  "description": "Bahrain",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/rBixF3P.png",
+  "logo": ""
+}

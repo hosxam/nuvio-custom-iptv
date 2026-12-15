@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:dz",
+  "type": "movie",
+  "name": "الجزائر",
+  "poster": "https://i.imgur.com/nhREk0o.png",
+  "description": "Algeria",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/nhREk0o.png",
+  "logo": ""
+}

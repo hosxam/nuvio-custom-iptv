@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:c2",
+  "type": "movie",
+  "name": "كلاسكيات 2",
+  "poster": "https://i.imgur.com/6G6fxs5.png",
+  "description": "Classic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Classic"
+  ],
+  "background": "https://i.imgur.com/6G6fxs5.png",
+  "logo": ""
+}

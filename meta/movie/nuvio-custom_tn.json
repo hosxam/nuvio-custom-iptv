@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:tn",
+  "type": "movie",
+  "name": "تونس",
+  "poster": "https://i.imgur.com/pMMUvkt.png",
+  "description": "Tunisia",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/pMMUvkt.png",
+  "logo": ""
+}

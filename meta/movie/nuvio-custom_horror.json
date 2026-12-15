@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:horror",
+  "type": "movie",
+  "name": "Horror",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Horror.png",
+  "description": "Horror movies",
+  "releaseInfo": "",
+  "genres": [
+    "Horror"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Horror.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Horror.png"
+}

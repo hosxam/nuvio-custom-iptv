@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:european",
+  "type": "movie",
+  "name": "European",
+  "poster": "https://i.imgur.com/zgMqQPQ.png",
+  "description": "European movies",
+  "releaseInfo": "",
+  "genres": [
+    "World"
+  ],
+  "background": "https://i.imgur.com/zgMqQPQ.png",
+  "logo": ""
+}

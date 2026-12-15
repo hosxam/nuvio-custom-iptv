@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:jo",
+  "type": "movie",
+  "name": "الأردن",
+  "poster": "https://i.imgur.com/4FXiyjn.png",
+  "description": "Jordan",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/4FXiyjn.png",
+  "logo": ""
+}

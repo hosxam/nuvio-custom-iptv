@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:fa2",
+  "type": "movie",
+  "name": "مميز 2",
+  "poster": "https://i.imgur.com/6G6fxs5.png",
+  "description": "Featured Arabic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Featured"
+  ],
+  "background": "https://i.imgur.com/6G6fxs5.png",
+  "logo": ""
+}

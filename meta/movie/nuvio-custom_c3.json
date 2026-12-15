@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:c3",
+  "type": "movie",
+  "name": "كلاسكيات 3",
+  "poster": "https://i.imgur.com/otAHLRo.png",
+  "description": "Classic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Classic"
+  ],
+  "background": "https://i.imgur.com/otAHLRo.png",
+  "logo": ""
+}

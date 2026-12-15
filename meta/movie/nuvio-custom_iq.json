@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:iq",
+  "type": "movie",
+  "name": "العراق",
+  "poster": "https://i.imgur.com/pGgp38I.png",
+  "description": "Iraq",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/pGgp38I.png",
+  "logo": ""
+}

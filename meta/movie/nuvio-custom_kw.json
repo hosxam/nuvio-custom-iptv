@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:kw",
+  "type": "movie",
+  "name": "الكويت",
+  "poster": "https://i.imgur.com/m4qheI4.png",
+  "description": "Kuwait",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/m4qheI4.png",
+  "logo": ""
+}

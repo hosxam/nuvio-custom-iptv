@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:latin",
+  "type": "movie",
+  "name": "Latin",
+  "poster": "https://i.imgur.com/rBixF3P.png",
+  "description": "Latin movies",
+  "releaseInfo": "",
+  "genres": [
+    "World"
+  ],
+  "background": "https://i.imgur.com/rBixF3P.png",
+  "logo": ""
+}

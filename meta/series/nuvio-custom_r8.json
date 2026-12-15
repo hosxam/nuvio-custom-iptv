@@ -1,0 +1,14 @@
+{
+  "id": "nuvio-custom:r8",
+  "type": "series",
+  "name": "مسلسلات رمضان 8",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Ramadan8.png",
+  "description": "مسلسلات رمضان 8",
+  "releaseInfo": "",
+  "genres": [
+    "Ramadan",
+    "Arabic"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Ramadan8.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Ramadan8.png"
+}

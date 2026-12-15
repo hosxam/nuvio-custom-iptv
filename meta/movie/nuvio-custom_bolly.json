@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:bolly",
+  "type": "movie",
+  "name": "Bollywood",
+  "poster": "https://i.imgur.com/6G6fxs5.png",
+  "description": "Bollywood movies",
+  "releaseInfo": "",
+  "genres": [
+    "World"
+  ],
+  "background": "https://i.imgur.com/6G6fxs5.png",
+  "logo": ""
+}

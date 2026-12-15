@@ -1,0 +1,14 @@
+{
+  "id": "nuvio-custom:r3",
+  "type": "series",
+  "name": "مسلسلات رمضان 3",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Ramadan3.png",
+  "description": "مسلسلات رمضان 3",
+  "releaseInfo": "",
+  "genres": [
+    "Ramadan",
+    "Arabic"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Ramadan3.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Ramadan3.png"
+}

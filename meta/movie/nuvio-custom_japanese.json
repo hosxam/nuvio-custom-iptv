@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:japanese",
+  "type": "movie",
+  "name": "Japanese",
+  "poster": "https://i.imgur.com/m4qheI4.png",
+  "description": "Japanese movies",
+  "releaseInfo": "",
+  "genres": [
+    "World"
+  ],
+  "background": "https://i.imgur.com/m4qheI4.png",
+  "logo": ""
+}

@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:ly",
+  "type": "movie",
+  "name": "ليبيا",
+  "poster": "https://i.imgur.com/btnhPjZ.png",
+  "description": "Libya",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/btnhPjZ.png",
+  "logo": ""
+}

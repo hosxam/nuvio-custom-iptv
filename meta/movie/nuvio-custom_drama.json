@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:drama",
+  "type": "movie",
+  "name": "Drama",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Drama.png",
+  "description": "Drama movies",
+  "releaseInfo": "",
+  "genres": [
+    "Drama"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Drama.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Drama.png"
+}

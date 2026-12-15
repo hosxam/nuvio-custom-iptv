@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:c8",
+  "type": "movie",
+  "name": "كلاسكيات 8",
+  "poster": "https://i.imgur.com/4FXiyjn.png",
+  "description": "Classic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Classic"
+  ],
+  "background": "https://i.imgur.com/4FXiyjn.png",
+  "logo": ""
+}

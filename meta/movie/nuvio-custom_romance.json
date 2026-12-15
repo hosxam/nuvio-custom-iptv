@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:romance",
+  "type": "movie",
+  "name": "Romance",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Romance.png",
+  "description": "Romance movies",
+  "releaseInfo": "",
+  "genres": [
+    "Romance"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Romance.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Romance.png"
+}

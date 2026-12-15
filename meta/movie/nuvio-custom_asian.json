@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:asian",
+  "type": "movie",
+  "name": "Asian",
+  "poster": "https://i.imgur.com/4FXiyjn.png",
+  "description": "Asian movies",
+  "releaseInfo": "",
+  "genres": [
+    "World"
+  ],
+  "background": "https://i.imgur.com/4FXiyjn.png",
+  "logo": ""
+}

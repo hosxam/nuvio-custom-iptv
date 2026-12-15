@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:sony",
+  "type": "movie",
+  "name": "Sony",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Sony.png",
+  "description": "Sony Pictures",
+  "releaseInfo": "",
+  "genres": [
+    "Studios"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Sony.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Sony.png"
+}

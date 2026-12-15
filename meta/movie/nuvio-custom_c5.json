@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:c5",
+  "type": "movie",
+  "name": "كلاسكيات 5",
+  "poster": "https://i.imgur.com/zgMqQPQ.png",
+  "description": "Classic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Classic"
+  ],
+  "background": "https://i.imgur.com/zgMqQPQ.png",
+  "logo": ""
+}

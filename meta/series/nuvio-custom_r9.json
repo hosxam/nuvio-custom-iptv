@@ -1,0 +1,14 @@
+{
+  "id": "nuvio-custom:r9",
+  "type": "series",
+  "name": "مسلسلات رمضان 9",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Ramadan9.png",
+  "description": "مسلسلات رمضان 9",
+  "releaseInfo": "",
+  "genres": [
+    "Ramadan",
+    "Arabic"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Ramadan9.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Ramadan9.png"
+}

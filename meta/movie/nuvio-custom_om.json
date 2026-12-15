@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:om",
+  "type": "movie",
+  "name": "عُمان",
+  "poster": "https://i.imgur.com/0HYTK6w.png",
+  "description": "Oman",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/0HYTK6w.png",
+  "logo": ""
+}

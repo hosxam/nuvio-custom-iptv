@@ -1,0 +1,14 @@
+{
+  "id": "nuvio-custom:r5",
+  "type": "series",
+  "name": "مسلسلات رمضان 5",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Ramadan5.png",
+  "description": "مسلسلات رمضان 5",
+  "releaseInfo": "",
+  "genres": [
+    "Ramadan",
+    "Arabic"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Ramadan5.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Ramadan5.png"
+}

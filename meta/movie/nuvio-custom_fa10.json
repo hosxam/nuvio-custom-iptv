@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:fa10",
+  "type": "movie",
+  "name": "مميز 10",
+  "poster": "https://i.imgur.com/uOzyKup.png",
+  "description": "Featured Arabic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Featured"
+  ],
+  "background": "https://i.imgur.com/uOzyKup.png",
+  "logo": ""
+}

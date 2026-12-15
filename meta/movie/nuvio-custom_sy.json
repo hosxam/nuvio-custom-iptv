@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:sy",
+  "type": "movie",
+  "name": "سوريا",
+  "poster": "https://i.imgur.com/uOzyKup.png",
+  "description": "Syria",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/uOzyKup.png",
+  "logo": ""
+}

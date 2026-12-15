@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:dis",
+  "type": "movie",
+  "name": "Disney",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Disney.png",
+  "description": "Disney",
+  "releaseInfo": "",
+  "genres": [
+    "Studios"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Disney.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Disney.png"
+}

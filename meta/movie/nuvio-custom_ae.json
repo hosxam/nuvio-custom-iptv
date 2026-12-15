@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:ae",
+  "type": "movie",
+  "name": "الإمارات",
+  "poster": "https://i.imgur.com/6G6fxs5.png",
+  "description": "UAE",
+  "releaseInfo": "",
+  "genres": [
+    "Country"
+  ],
+  "background": "https://i.imgur.com/6G6fxs5.png",
+  "logo": ""
+}

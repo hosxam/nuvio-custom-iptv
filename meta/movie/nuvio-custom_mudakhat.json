@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:mudakhat",
+  "type": "movie",
+  "name": "مقدمات",
+  "poster": "https://stremio-iptv-szie.onrender.com/poster/Mudakhat.png",
+  "description": "مقدمات",
+  "releaseInfo": "",
+  "genres": [
+    "Arabic"
+  ],
+  "background": "https://stremio-iptv-szie.onrender.com/poster/Mudakhat.png",
+  "logo": "https://stremio-iptv-szie.onrender.com/poster/Mudakhat.png"
+}

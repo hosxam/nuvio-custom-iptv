@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:fa4",
+  "type": "movie",
+  "name": "مميز 4",
+  "poster": "https://i.imgur.com/m4qheI4.png",
+  "description": "Featured Arabic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Featured"
+  ],
+  "background": "https://i.imgur.com/m4qheI4.png",
+  "logo": ""
+}

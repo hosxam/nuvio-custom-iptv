@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:african",
+  "type": "movie",
+  "name": "African",
+  "poster": "https://i.imgur.com/0HYTK6w.png",
+  "description": "African movies",
+  "releaseInfo": "",
+  "genres": [
+    "World"
+  ],
+  "background": "https://i.imgur.com/0HYTK6w.png",
+  "logo": ""
+}

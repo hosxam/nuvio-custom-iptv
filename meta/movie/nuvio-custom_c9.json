@@ -1,0 +1,13 @@
+{
+  "id": "nuvio-custom:c9",
+  "type": "movie",
+  "name": "كلاسكيات 9",
+  "poster": "https://i.imgur.com/SWa6PX4.png",
+  "description": "Classic movies",
+  "releaseInfo": "",
+  "genres": [
+    "Classic"
+  ],
+  "background": "https://i.imgur.com/SWa6PX4.png",
+  "logo": ""
+}
