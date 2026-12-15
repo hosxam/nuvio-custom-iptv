@@ -8,6 +8,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         p = path.split('?')[0].split('#')[0].lstrip('/')
         if p in ('', 'manifest.json'):
             return os.path.join(BASE, 'manifest.json')
+        p = p.replace(':', '_')
         return os.path.join(BASE, p)
 
     def log_message(self, format, *args):
