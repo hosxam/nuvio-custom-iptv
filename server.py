@@ -1,37 +1,22 @@
-from flask import Flask, jsonify, send_from_directory, abort
-import os, json
+import http.server
+import os
+import json
 
-app = Flask(__name__)
 BASE = os.path.dirname(os.path.abspath(__file__))
 
-@app.route('/')
-def index():
-    return send_from_directory(BASE, 'manifest.json')
+class Handler(http.server.SimpleHTTPRequestHandler):
+    def translate_path(self, path):
+        if path == '/' or path == '/manifest.json':
+            return os.path.join(BASE, 'manifest.json')
+        if path.startswith('/catalog/'):
+            return os.path.join(BASE, 'catalog', path[1:])
+        if path.startswith('/meta/'):
+            return os.path.join(BASE, 'meta', path[1:])
+        if path.startswith('/stream/'):
+            return os.path.join(BASE, 'stream', path[1:])
+        return os.path.join(BASE, path.lstrip('/'))
 
-@app.route('/manifest.json')
-def manifest():
-    return send_from_directory(BASE, 'manifest.json')
+    def log_message(self, format, *args):
+        pass
 
-@app.route('/catalog/<path:rest>')
-def catalog(rest):
-    path = os.path.join(BASE, 'catalog', rest)
-    if not os.path.exists(path):
-        abort(404)
-    return send_from_directory(os.path.dirname(path), os.path.basename(path))
-
-@app.route('/meta/<path:rest>')
-def meta(rest):
-    path = os.path.join(BASE, 'meta', rest)
-    if not os.path.exists(path):
-        abort(404)
-    return send_from_directory(os.path.dirname(path), os.path.basename(path))
-
-@app.route('/stream/<path:rest>')
-def stream(rest):
-    path = os.path.join(BASE, 'stream', rest)
-    if not os.path.exists(path):
-        abort(404)
-    return send_from_directory(os.path.dirname(path), os.path.basename(path))
-
-if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=8080, debug=False)
+http.server.HTTPServer(('0.0.0.0', 8080), Handler).serve_forever()
