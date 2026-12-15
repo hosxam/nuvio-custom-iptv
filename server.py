@@ -1,20 +1,14 @@
 import http.server
 import os
-import json
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 
 class Handler(http.server.SimpleHTTPRequestHandler):
     def translate_path(self, path):
-        if path == '/' or path == '/manifest.json':
+        p = path.split('?')[0].split('#')[0].lstrip('/')
+        if p in ('', 'manifest.json'):
             return os.path.join(BASE, 'manifest.json')
-        if path.startswith('/catalog/'):
-            return os.path.join(BASE, 'catalog', path[1:])
-        if path.startswith('/meta/'):
-            return os.path.join(BASE, 'meta', path[1:])
-        if path.startswith('/stream/'):
-            return os.path.join(BASE, 'stream', path[1:])
-        return os.path.join(BASE, path.lstrip('/'))
+        return os.path.join(BASE, p)
 
     def log_message(self, format, *args):
         pass
