@@ -135,9 +135,7 @@
     }
   ],
   "resources": [
-    { "name": "catalog", "types": ["tv", "movie", "series"] },
-    { "name": "meta", "types": ["tv", "movie", "series"] },
-    { "name": "stream", "types": ["tv"] }
+    { "name": "catalog", "types": ["tv", "movie", "series"] }
   ],
   "idPrefixes": ["nuvio-custom:"],
   "behaviorHints": {
