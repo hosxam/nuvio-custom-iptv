@@ -1,0 +1,17 @@
+{"metas":[
+{"id":"nuvio-custom:sa","type":"movie","name":"السعودية","poster":"https://i.imgur.com/hVNIwgE.png","posterShape":"landscape","background":"https://i.imgur.com/hVNIwgE.png","genres":["Country"],"description":"Saudi Arabia"},
+{"id":"nuvio-custom:ae","type":"movie","name":"الإمارات","poster":"https://i.imgur.com/6G6fxs5.png","posterShape":"landscape","background":"https://i.imgur.com/6G6fxs5.png","genres":["Country"],"description":"UAE"},
+{"id":"nuvio-custom:eg","type":"movie","name":"مصر","poster":"https://i.imgur.com/otAHLRo.png","posterShape":"landscape","background":"https://i.imgur.com/otAHLRo.png","genres":["Country"],"description":"Egypt"},
+{"id":"nuvio-custom:kw","type":"movie","name":"الكويت","poster":"https://i.imgur.com/m4qheI4.png","posterShape":"landscape","background":"https://i.imgur.com/m4qheI4.png","genres":["Country"],"description":"Kuwait"},
+{"id":"nuvio-custom:qa","type":"movie","name":"قطر","poster":"https://i.imgur.com/zgMqQPQ.png","posterShape":"landscape","background":"https://i.imgur.com/zgMqQPQ.png","genres":["Country"],"description":"Qatar"},
+{"id":"nuvio-custom:bh","type":"movie","name":"البحرين","poster":"https://i.imgur.com/rBixF3P.png","posterShape":"landscape","background":"https://i.imgur.com/rBixF3P.png","genres":["Country"],"description":"Bahrain"},
+{"id":"nuvio-custom:om","type":"movie","name":"عُمان","poster":"https://i.imgur.com/0HYTK6w.png","posterShape":"landscape","background":"https://i.imgur.com/0HYTK6w.png","genres":["Country"],"description":"Oman"},
+{"id":"nuvio-custom:jo","type":"movie","name":"الأردن","poster":"https://i.imgur.com/4FXiyjn.png","posterShape":"landscape","background":"https://i.imgur.com/4FXiyjn.png","genres":["Country"],"description":"Jordan"},
+{"id":"nuvio-custom:lb","type":"movie","name":"لبنان","poster":"https://i.imgur.com/SWa6PX4.png","posterShape":"landscape","background":"https://i.imgur.com/SWa6PX4.png","genres":["Country"],"description":"Lebanon"},
+{"id":"nuvio-custom:sy","type":"movie","name":"سوريا","poster":"https://i.imgur.com/uOzyKup.png","posterShape":"landscape","background":"https://i.imgur.com/uOzyKup.png","genres":["Country"],"description":"Syria"},
+{"id":"nuvio-custom:iq","type":"movie","name":"العراق","poster":"https://i.imgur.com/pGgp38I.png","posterShape":"landscape","background":"https://i.imgur.com/pGgp38I.png","genres":["Country"],"description":"Iraq"},
+{"id":"nuvio-custom:tn","type":"movie","name":"تونس","poster":"https://i.imgur.com/pMMUvkt.png","posterShape":"landscape","background":"https://i.imgur.com/pMMUvkt.png","genres":["Country"],"description":"Tunisia"},
+{"id":"nuvio-custom:dz","type":"movie","name":"الجزائر","poster":"https://i.imgur.com/nhREk0o.png","posterShape":"landscape","background":"https://i.imgur.com/nhREk0o.png","genres":["Country"],"description":"Algeria"},
+{"id":"nuvio-custom:ma","type":"movie","name":"المغرب","poster":"https://i.imgur.com/IlT8U6S.png","posterShape":"landscape","background":"https://i.imgur.com/IlT8U6S.png","genres":["Country"],"description":"Morocco"},
+{"id":"nuvio-custom:ly","type":"movie","name":"ليبيا","poster":"https://i.imgur.com/btnhPjZ.png","posterShape":"landscape","background":"https://i.imgur.com/btnhPjZ.png","genres":["Country"],"description":"Libya"}
+]}

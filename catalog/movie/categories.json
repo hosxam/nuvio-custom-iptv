@@ -1,0 +1,6 @@
+{"metas":[
+{"id":"nuvio-custom:cat1","type":"movie","name":"مقدمات","poster":"https://i.imgur.com/hVNIwgE.png","posterShape":"landscape","background":"https://i.imgur.com/hVNIwgE.png","genres":["Category"],"description":"Category"},
+{"id":"nuvio-custom:cat2","type":"movie","name":"مسلسلات","poster":"https://i.imgur.com/6G6fxs5.png","posterShape":"landscape","background":"https://i.imgur.com/6G6fxs5.png","genres":["Category"],"description":"Category"},
+{"id":"nuvio-custom:cat3","type":"movie","name":"أفلام","poster":"https://i.imgur.com/otAHLRo.png","posterShape":"landscape","background":"https://i.imgur.com/otAHLRo.png","genres":["Category"],"description":"Category"},
+{"id":"nuvio-custom:cat4","type":"movie","name":"أغاني","poster":"https://i.imgur.com/m4qheI4.png","posterShape":"landscape","background":"https://i.imgur.com/m4qheI4.png","genres":["Category"],"description":"Category"}
+]}

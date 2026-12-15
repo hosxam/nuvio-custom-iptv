@@ -1,0 +1,12 @@
+{"metas":[
+{"id":"nuvio-custom:hll","type":"movie","name":"Hollywood","poster":"https://i.imgur.com/hVNIwgE.png","posterShape":"landscape","background":"https://i.imgur.com/hVNIwgE.png","genres":["World"],"description":"Hollywood movies"},
+{"id":"nuvio-custom:bolly","type":"movie","name":"Bollywood","poster":"https://i.imgur.com/6G6fxs5.png","posterShape":"landscape","background":"https://i.imgur.com/6G6fxs5.png","genres":["World"],"description":"Bollywood movies"},
+{"id":"nuvio-custom:korean","type":"movie","name":"Korean","poster":"https://i.imgur.com/otAHLRo.png","posterShape":"landscape","background":"https://i.imgur.com/otAHLRo.png","genres":["World"],"description":"Korean movies"},
+{"id":"nuvio-custom:japanese","type":"movie","name":"Japanese","poster":"https://i.imgur.com/m4qheI4.png","posterShape":"landscape","background":"https://i.imgur.com/m4qheI4.png","genres":["World"],"description":"Japanese movies"},
+{"id":"nuvio-custom:european","type":"movie","name":"European","poster":"https://i.imgur.com/zgMqQPQ.png","posterShape":"landscape","background":"https://i.imgur.com/zgMqQPQ.png","genres":["World"],"description":"European movies"},
+{"id":"nuvio-custom:latin","type":"movie","name":"Latin","poster":"https://i.imgur.com/rBixF3P.png","posterShape":"landscape","background":"https://i.imgur.com/rBixF3P.png","genres":["World"],"description":"Latin movies"},
+{"id":"nuvio-custom:african","type":"movie","name":"African","poster":"https://i.imgur.com/0HYTK6w.png","posterShape":"landscape","background":"https://i.imgur.com/0HYTK6w.png","genres":["World"],"description":"African movies"},
+{"id":"nuvio-custom:asian","type":"movie","name":"Asian","poster":"https://i.imgur.com/4FXiyjn.png","posterShape":"landscape","background":"https://i.imgur.com/4FXiyjn.png","genres":["World"],"description":"Asian movies"},
+{"id":"nuvio-custom:me","type":"movie","name":"Middle East","poster":"https://i.imgur.com/SWa6PX4.png","posterShape":"landscape","background":"https://i.imgur.com/SWa6PX4.png","genres":["World"],"description":"Middle East movies"},
+{"id":"nuvio-custom:indie","type":"movie","name":"Indie","poster":"https://i.imgur.com/uOzyKup.png","posterShape":"landscape","background":"https://i.imgur.com/uOzyKup.png","genres":["World"],"description":"Indie movies"}
+]}
