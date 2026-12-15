@@ -1,9 +1,12 @@
-{"metas":[
-{"id":"nuvio-custom:star","type":"tv","name":"Star Channel","poster":"https://stremio-iptv-szie.onrender.com/poster/Star.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/Star.png","background":"https://stremio-iptv-szie.onrender.com/poster/Star.png","genres":["English"],"description":"Star Channel"},
-{"id":"nuvio-custom:fox","type":"tv","name":"Fox","poster":"https://stremio-iptv-szie.onrender.com/poster/Fox.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/Fox.png","background":"https://stremio-iptv-szie.onrender.com/poster/Fox.png","genres":["English"],"description":"Fox"},
-{"id":"nuvio-custom:hg","type":"tv","name":"HGTV","poster":"https://stremio-iptv-szie.onrender.com/poster/HGTV.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/HGTV.png","background":"https://stremio-iptv-szie.onrender.com/poster/HGTV.png","genres":["English"],"description":"HGTV"},
-{"id":"nuvio-custom:disc","type":"tv","name":"Discovery","poster":"https://stremio-iptv-szie.onrender.com/poster/Discovery.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/Discovery.png","background":"https://stremio-iptv-szie.onrender.com/poster/Discovery.png","genres":["English"],"description":"Discovery"},
-{"id":"nuvio-custom:nat","type":"tv","name":"Nat Geo","poster":"https://stremio-iptv-szie.onrender.com/poster/NatGeo.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/NatGeo.png","background":"https://stremio-iptv-szie.onrender.com/poster/NatGeo.png","genres":["English"],"description":"National Geographic"},
-{"id":"nuvio-custom:bseries","type":"tv","name":"beIN Series","poster":"https://stremio-iptv-szie.onrender.com/poster/beINSeries.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/beINSeries.png","background":"https://stremio-iptv-szie.onrender.com/poster/beINSeries.png","genres":["English"],"description":"beIN Series"},
-{"id":"nuvio-custom:bmovies","type":"tv","name":"beIN Movies","poster":"https://stremio-iptv-szie.onrender.com/poster/beINMovies.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/beINMovies.png","background":"https://stremio-iptv-szie.onrender.com/poster/beINMovies.png","genres":["English"],"description":"beIN Movies"}
-]}
+{
+  "metas": [
+    {"id": "iptv:c7df18202be2", "type": "tv", "name": "beIN Movies 2 Action", "poster": "https://i.imgur.com/jMGd93V.png", "description": "beIN Movies 2 Action"},
+    {"id": "iptv:0458a7e76357", "type": "tv", "name": "Asian Drama", "poster": "https://i.imgur.com/wqtN7mH.png", "description": "Asian Drama channel"},
+    {"id": "iptv:66f3bc0cd77b", "type": "tv", "name": "beIN Movies 3 Drama", "poster": "https://i.imgur.com/STmIWSa.png", "description": "beIN Movies 3 Drama"},
+    {"id": "iptv:455035bc1909", "type": "tv", "name": "beIN Movies 4 Family", "poster": "https://i.imgur.com/CjFA3mj.png", "description": "beIN Movies 4 Family"},
+    {"id": "iptv:a3b3b057a30f", "type": "tv", "name": "BET Comedy Movies", "poster": "https://images.pluto.tv/channels/68c32d88f56983aba40052bd/colorLogoPNG_1759246622596.png", "description": "BET Comedy Movies"},
+    {"id": "iptv:de17f4a529ad", "type": "tv", "name": "Rotana Comedy", "poster": "https://i.imgur.com/IlT8U6S.png", "description": "Rotana Comedy"},
+    {"id": "iptv:f26f4e9fbb72", "type": "tv", "name": "American Horrors", "poster": "https://image.roku.com/developer_channels/prod/16f5571a82819e8992a748c70b256cbe63105f4b546b73d129668dc2cb701d91.png", "description": "American Horrors"},
+    {"id": "iptv:d01e871c3786", "type": "tv", "name": "Antenna Horror", "poster": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/uzhasy/picon.png", "description": "Antenna Horror"}
+  ]
+}

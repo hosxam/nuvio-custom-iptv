@@ -1,10 +1,12 @@
-{"metas":[
-{"id":"nuvio-custom:net","type":"tv","name":"Netflix","poster":"https://stremio-iptv-szie.onrender.com/poster/Netflix.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/Netflix.png","background":"https://stremio-iptv-szie.onrender.com/poster/Netflix.png","genres":["Streaming"],"description":"Netflix"},
-{"id":"nuvio-custom:prime","type":"tv","name":"Prime Video","poster":"https://stremio-iptv-szie.onrender.com/poster/PrimeVideo.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/PrimeVideo.png","background":"https://stremio-iptv-szie.onrender.com/poster/PrimeVideo.png","genres":["Streaming"],"description":"Amazon Prime Video"},
-{"id":"nuvio-custom:disney","type":"tv","name":"Disney+","poster":"https://stremio-iptv-szie.onrender.com/poster/DisneyPlus.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/DisneyPlus.png","background":"https://stremio-iptv-szie.onrender.com/poster/DisneyPlus.png","genres":["Streaming"],"description":"Disney+"},
-{"id":"nuvio-custom:hbo","type":"tv","name":"HBO","poster":"https://stremio-iptv-szie.onrender.com/poster/HBO.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/HBO.png","background":"https://stremio-iptv-szie.onrender.com/poster/HBO.png","genres":["Streaming"],"description":"HBO"},
-{"id":"nuvio-custom:apple","type":"tv","name":"Apple TV","poster":"https://stremio-iptv-szie.onrender.com/poster/AppleTV.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/AppleTV.png","background":"https://stremio-iptv-szie.onrender.com/poster/AppleTV.png","genres":["Streaming"],"description":"Apple TV+"},
-{"id":"nuvio-custom:shahid","type":"tv","name":"Shahid","poster":"https://stremio-iptv-szie.onrender.com/poster/Shahid.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/Shahid.png","background":"https://stremio-iptv-szie.onrender.com/poster/Shahid.png","genres":["Streaming","Arabic"],"description":"Shahid"},
-{"id":"nuvio-custom:osn","type":"tv","name":"OSN","poster":"https://stremio-iptv-szie.onrender.com/poster/OSN.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/OSN.png","background":"https://stremio-iptv-szie.onrender.com/poster/OSN.png","genres":["Streaming"],"description":"OSN"},
-{"id":"nuvio-custom:starz","type":"tv","name":"STARZPLAY","poster":"https://stremio-iptv-szie.onrender.com/poster/STARZPLAY.png","posterShape":"square","logo":"https://stremio-iptv-szie.onrender.com/poster/STARZPLAY.png","background":"https://stremio-iptv-szie.onrender.com/poster/STARZPLAY.png","genres":["Streaming"],"description":"STARZPLAY"}
-]}
+{
+  "metas": [
+    {"id": "iptv:d2e3971bbdf6", "type": "tv", "name": "OSN Movies Action", "poster": "https://i.imgur.com/uOzyKup.png", "description": "OSN Movies Action"},
+    {"id": "iptv:633a2af3f8c4", "type": "tv", "name": "Movies Action", "poster": "", "description": "Movies Action channel"},
+    {"id": "iptv:0ae77c108cbe", "type": "tv", "name": "Movies Thriller", "poster": "", "description": "Movies Thriller channel"},
+    {"id": "iptv:788eccc467a7", "type": "tv", "name": "AMC Thrillers", "poster": "https://i.imgur.com/EVD0aIt.png", "description": "AMC Thrillers"},
+    {"id": "iptv:f70b449a7304", "type": "tv", "name": "American Crime Channel", "poster": "https://provider-static.plex.tv/epg/cms/production/5d4ac35c-dd3f-4f56-a272-41ebfe3477a9/american_crime_channel_dark_logo_-_Kam_JeyRDXV2.png", "description": "American Crime Channel"},
+    {"id": "iptv:c1586e7acdbd", "type": "tv", "name": "Antenna Crime", "poster": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kriminal-film/picon.png", "description": "Antenna Crime"},
+    {"id": "iptv:13c4b2019bd8", "type": "tv", "name": "AXN Crime", "poster": "https://static.wikia.nocookie.net/logopedia/images/1/13/AXNCRIME_2026_V_WHITE_VIOLET_RGB_HERO_01.svg/revision/latest?cb=20260808120407", "description": "AXN Crime"},
+    {"id": "iptv:e0f9150f7d30", "type": "tv", "name": "CSI: Crime Scene Investigation", "poster": "", "description": "CSI channel"}
+  ]
+}
